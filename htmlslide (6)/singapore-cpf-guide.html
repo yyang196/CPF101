@@ -1,0 +1,2040 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>新加坡 CPF 公积金制度全景演示稿（公民与 PR 通用版）</title>
+    <!-- Google Fonts loading Cormorant Garamond and Work Sans -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&amp;family=Work+Sans:wght@400;500;600&amp;family=Noto+Sans+SC:wght@400;500;700&amp;display=swap">
+    <style>
+        :root {
+            /* Warm paper base */
+            --canvas: #F2EEDF;
+            --paper-2: #ECE6D2;
+            --ink: #2A241B;
+            --ink-soft: #5C5345;
+            
+            /* Pastel accent colors */
+            --pink: #E1A4C2;
+            --lemon: #D6DD63;
+            --blush: #E8C9B6;
+            --sage: #B7C7A8;
+            --lilac: #C9BEDC;
+            --card-fill: rgba(255, 255, 255, 0.58);
+            
+            /* Rules and borders */
+            --rule-soft: rgba(42, 36, 27, 0.18);
+            --rule-medium: rgba(42, 36, 27, 0.35);
+            
+            /* Font stacks */
+            --font-display: "Cormorant Garamond", "Noto Serif SC", serif;
+            --font-body: "Work Sans", "Noto Sans SC", sans-serif;
+            
+            /* Default Slide dimensions */
+            --ref-width: 1920px;
+            --ref-height: 1080px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow-x: hidden;
+            background: #1a1a1a; /* Dark stage frames the cream card nicely */
+        }
+
+        html {
+            scroll-snap-type: y mandatory;
+            scroll-behavior: smooth;
+        }
+
+        i, em, cite, address, dfn, var {
+            font-style: normal; /* Hard guideline: no italic slop */
+        }
+
+        /* Slide layout styles */
+        .slide {
+            width: 100vw;
+            height: 100vh;
+            height: 100dvh;
+            scroll-snap-align: start;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .slide-inner {
+            width: 1920px;
+            height: 1080px;
+            box-sizing: border-box;
+            flex-shrink: 0;
+            position: relative;
+            transform-origin: center center;
+            background: var(--canvas);
+            color: var(--ink);
+            padding: 60px 80px 50px 80px; /* Precise top, left/right, bottom margins */
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            transition: opacity 0.5s ease;
+        }
+
+        /* Fixed page chrome labels */
+        .chrome-eyebrow {
+            position: absolute;
+            top: 60px;
+            left: 80px;
+            font-family: var(--font-body);
+            font-size: 28px;
+            font-weight: 500;
+            color: var(--ink);
+            letter-spacing: -0.01em;
+            pointer-events: auto;
+        }
+
+        .chrome-pagedot {
+            position: absolute;
+            top: 60px;
+            right: 80px;
+            font-family: var(--font-display);
+            font-size: 26px;
+            font-weight: 400;
+            font-style: italic; /* Permitted italic for page numbers */
+            color: var(--ink-soft);
+            pointer-events: auto;
+        }
+
+        .chrome-footer {
+            position: absolute;
+            bottom: 50px;
+            left: 80px;
+            right: 80px;
+            display: flex;
+            justify-content: space-between;
+            font-family: var(--font-display);
+            font-size: 26px;
+            font-weight: 400;
+            font-style: italic;
+            color: var(--ink-soft);
+            border-top: 1px dashed var(--rule-soft);
+            padding-top: 12px;
+            pointer-events: auto;
+        }
+
+        /* Slide Content wrapper */
+        .slide-content {
+            flex: 1;
+            margin-top: 60px;
+            margin-bottom: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+        }
+
+        /* Typography headings and tags */
+        h1.title-display {
+            font-family: var(--font-display);
+            font-size: 132px;
+            font-weight: 500;
+            line-height: 1.05;
+            letter-spacing: -0.02em;
+            color: var(--ink);
+        }
+
+        h2.section-headline {
+            font-family: var(--font-display);
+            font-size: 76px;
+            font-weight: 500;
+            line-height: 1.1;
+            letter-spacing: -0.015em;
+            color: var(--ink);
+            margin-bottom: 24px;
+        }
+
+        h2.section-headline em {
+            font-family: var(--font-display);
+            font-style: italic;
+            font-weight: 400;
+            color: var(--ink-soft);
+        }
+
+        h3.card-headline {
+            font-family: var(--font-display);
+            font-size: 42px;
+            font-weight: 500;
+            line-height: 1.2;
+            letter-spacing: -0.01em;
+            color: var(--ink);
+            margin-bottom: 12px;
+        }
+
+        p.body-text {
+            font-family: var(--font-body);
+            font-size: 24px;
+            font-weight: 400;
+            line-height: 1.6;
+            color: var(--ink-soft);
+        }
+
+        p.body-text strong {
+            font-weight: 600;
+            color: var(--ink);
+        }
+
+        .highlight-accent {
+            color: var(--ink);
+            border-bottom: 3px solid var(--pink);
+            padding-bottom: 2px;
+        }
+
+        /* Soft containers and cards */
+        .card-soft {
+            background: var(--card-fill);
+            border-radius: 32px;
+            padding: 36px 40px;
+            box-shadow: none;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 100%;
+        }
+
+        .card-color {
+            border-radius: 32px;
+            padding: 36px 40px;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card-color.pink { background-color: var(--pink); }
+        .card-color.lemon { background-color: var(--lemon); }
+        .card-color.blush { background-color: var(--blush); }
+        .card-color.sage { background-color: var(--sage); }
+        .card-color.lilac { background-color: var(--lilac); }
+
+        /* Structural Layout Grids */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 32px;
+            align-items: stretch;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            align-items: stretch;
+        }
+
+        .grid-4 {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            align-items: stretch;
+        }
+
+        /* Status badges and pills */
+        .pill {
+            display: inline-flex;
+            align-items: center;
+            border-radius: 999px;
+            padding: 8px 20px;
+            font-family: var(--font-body);
+            font-size: 18px;
+            font-weight: 500;
+            color: var(--ink);
+            width: fit-content;
+            margin-bottom: 16px;
+        }
+
+        .pill.pink { background-color: var(--pink); }
+        .pill.lemon { background-color: var(--lemon); }
+        .pill.blush { background-color: var(--blush); }
+        .pill.sage { background-color: var(--sage); }
+        .pill.white-border { background-color: var(--card-fill); border: 1.5px solid var(--ink); }
+
+        /* Ornaments and numbers */
+        .numeral-hero {
+            font-family: var(--font-display);
+            font-size: 144px;
+            font-weight: 500;
+            line-height: 0.9;
+            letter-spacing: -0.02em;
+            color: var(--ink);
+            margin-bottom: 8px;
+        }
+
+        .numeral-step {
+            font-family: var(--font-display);
+            font-style: italic;
+            font-size: 56px;
+            font-weight: 400;
+            color: var(--ink-soft);
+            margin-bottom: 12px;
+        }
+
+        /* Swatch visual signature */
+        .swatch-row {
+            display: flex;
+            gap: 12px;
+        }
+
+        .swatch-dot {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+        }
+
+        /* Custom timeline track */
+        .timeline-track {
+            position: relative;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-top: 80px;
+            margin-bottom: 80px;
+        }
+
+        .timeline-line {
+            position: absolute;
+            top: 24px;
+            left: 5%;
+            right: 5%;
+            height: 2px;
+            background: var(--ink);
+            z-index: 1;
+        }
+
+        .timeline-node {
+            position: relative;
+            z-index: 2;
+            width: 14%;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .timeline-dot {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: var(--pink);
+            border: 4px solid var(--canvas);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 16px;
+            transition: transform 0.3s ease;
+        }
+
+        .timeline-dot::after {
+            content: '';
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: var(--ink);
+        }
+
+        /* Timeline bottom card columns */
+        .timeline-columns {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 36px;
+            margin-top: 10px;
+        }
+
+        /* Animation effects */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+                        transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .slide.visible .reveal {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .reveal-delay-1 { transition-delay: 0.15s; }
+        .reveal-delay-2 { transition-delay: 0.3s; }
+        .reveal-delay-3 { transition-delay: 0.45s; }
+        .reveal-delay-4 { transition-delay: 0.6s; }
+
+        /* Media queries and PDF print behavior */
+        @media print {
+            body {
+                background: var(--canvas) !important;
+            }
+            .slide {
+                width: 1920px !important;
+                height: 1080px !important;
+                page-break-after: always !important;
+                break-after: page !important;
+                display: block !important;
+                position: relative !important;
+            }
+            .slide-inner {
+                transform: none !important;
+                position: relative !important;
+                top: 0 !important;
+                left: 0 !important;
+                box-shadow: none !important;
+                width: 1920px !important;
+                height: 1080px !important;
+            }
+            .nav-dots, .keyboard-hint {
+                display: none !important;
+            }
+        }
+
+        /* Interactive controls */
+        .nav-dots {
+            position: fixed;
+            right: 32px;
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            z-index: 1000;
+        }
+
+        .dot {
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background: rgba(42, 36, 27, 0.25);
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .dot.active {
+            background: var(--ink);
+            transform: scale(1.4);
+        }
+
+        .keyboard-hint {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-family: var(--font-body);
+            font-size: 16px;
+            color: var(--ink-soft);
+            opacity: 0.55;
+            z-index: 1000;
+            pointer-events: none;
+            transition: opacity 0.5s ease;
+        }
+
+        /* Mobile specific style override */
+        html.is-mobile,
+        html.is-mobile body {
+            height: auto;
+            overflow-x: hidden;
+        }
+
+        html.is-mobile {
+            scroll-snap-type: none;
+        }
+
+        html.is-mobile .slide {
+            width: 100vw;
+            scroll-snap-align: none;
+            display: block;
+            overflow: hidden;
+            position: relative;
+            margin: 0 0 16px 0;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+        }
+
+        html.is-mobile .slide-inner {
+            transform-origin: top left;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+
+        html.is-mobile .nav-dots,
+        html.is-mobile .keyboard-hint {
+            display: none !important;
+        }
+    </style>
+</head>
+<body>
+    <nav class="nav-dots"></nav>
+
+    <!-- Slide 1: Cover -->
+    <section class="slide" data-label="封面">
+        <div class="slide-inner" style="background: linear-gradient(135deg, var(--canvas), var(--paper-2));">
+            <div class="chrome-eyebrow">CPF SYSTEM OVERVIEW</div>
+            <div class="chrome-pagedot">I</div>
+            
+            <div class="slide-content" style="justify-content: space-between; height: 100%;">
+                <div style="margin-top: auto; margin-bottom: auto;">
+                    <div class="swatch-row reveal" style="margin-bottom: 40px;">
+                        <div class="swatch-dot" style="background-color: var(--pink);"></div>
+                        <div class="swatch-dot" style="background-color: var(--lemon);"></div>
+                        <div class="swatch-dot" style="background-color: var(--blush);"></div>
+                        <div class="swatch-dot" style="background-color: var(--sage);"></div>
+                        <div class="swatch-dot" style="background-color: var(--lilac);"></div>
+                    </div>
+                    <h1 class="title-display reveal reveal-delay-1" style="font-size: 110px;">
+                        新加坡中央公积金<em>（CPF）</em><br>制度全景
+                    </h1>
+                    <p class="body-text reveal reveal-delay-2" style="font-size: 36px; color: var(--ink); margin-top: 24px; font-family: var(--font-display);">
+                        退休 · 医疗 · 住房，一个账户体系打通
+                    </p>
+                </div>
+            </div>
+
+            <div class="chrome-footer">
+                <span>数据口径：2026.1.1 ｜ 面向新加坡公民与永久居民</span>
+                <span>教育性内容，非投资建议 ｜ 2026.7.2 审核</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 2: 制度定位 -->
+    <section class="slide" data-label="制度定位">
+        <div class="slide-inner">
+            <div class="chrome-eyebrow">INTRODUCTION</div>
+            <div class="chrome-pagedot">II</div>
+            
+            <div class="slide-content">
+                <h2 class="section-headline reveal">制度定位：<em>一句话看懂 CPF</em></h2>
+                <div class="grid-2 reveal reveal-delay-1" style="height: 520px;">
+                    <div class="card-color blush" style="padding: 48px;">
+                        <div>
+                            <div class="pill white-border">CORE CONCEPT</div>
+                            <h3 class="card-headline" style="font-size: 56px; margin-top: 16px; line-height: 1.3;">
+                                强制 + 完全积累<br>+ 纯个人账户
+                            </h3>
+                        </div>
+                        <p class="body-text" style="color: var(--ink); font-size: 26px;">
+                            与多数国家「现收现付」社保不同：所有资金全部进入会员个人账户，由政府保证利率并实现闭环积累，不存在代际资金池。
+                        </p>
+                    </div>
+                    
+                    <div class="card-soft" style="padding: 48px;">
+                        <h3 class="card-headline">三大核心政策意图</h3>
+                        <div style="display: flex; flex-direction: column; gap: 24px; margin-top: 16px;">
+                            <p class="body-text">
+                                <strong>① 退休保障</strong>：通过终身年金化计划（CPF LIFE）提供稳定晚年现金流入。
+                            </p>
+                            <p class="body-text">
+                                <strong>② 住房自有</strong>：公积金买房与组屋（HDB）制度深度咬合，实现全岛 <strong>&gt;90%</strong> 组屋自拥。
+                            </p>
+                            <p class="body-text">
+                                <strong>③ 医疗自付</strong>：通过医疗专项储蓄与强制重疾医疗保险实现终身医疗自足。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chrome-footer">
+                <span>新加坡中央公积金（CPF）制度全景</span>
+                <span>2026.7.2 审核</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 3: 历史沿革 -->
+    <section class="slide" data-label="历史沿革">
+        <div class="slide-inner">
+            <div class="chrome-eyebrow">HISTORY</div>
+            <div class="chrome-pagedot">III</div>
+            
+            <div class="slide-content" style="justify-content: flex-start;">
+                <h2 class="section-headline reveal">历史沿革：<em>从单一储蓄到全面保障</em></h2>
+                
+                <div class="timeline-track reveal reveal-delay-1">
+                    <div class="timeline-line"></div>
+                    
+                    <div class="timeline-node">
+                        <div class="timeline-dot"></div>
+                        <p class="body-text" style="font-size: 22px; font-weight: 600;">1955</p>
+                        <p class="body-text" style="font-size: 16px;">CPF 成立</p>
+                    </div>
+                    <div class="timeline-node">
+                        <div class="timeline-dot"></div>
+                        <p class="body-text" style="font-size: 22px; font-weight: 600;">1968</p>
+                        <p class="body-text" style="font-size: 16px;">开启购房</p>
+                    </div>
+                    <div class="timeline-node">
+                        <div class="timeline-dot"></div>
+                        <p class="body-text" style="font-size: 22px; font-weight: 600;">1984</p>
+                        <p class="body-text" style="font-size: 16px;">Medisave</p>
+                    </div>
+                    <div class="timeline-node">
+                        <div class="timeline-dot"></div>
+                        <p class="body-text" style="font-size: 22px; font-weight: 600;">1990</p>
+                        <p class="body-text" style="font-size: 16px;">MediShield</p>
+                    </div>
+                    <div class="timeline-node">
+                        <div class="timeline-dot"></div>
+                        <p class="body-text" style="font-size: 22px; font-weight: 600;">2009</p>
+                        <p class="body-text" style="font-size: 16px;">CPF LIFE</p>
+                    </div>
+                    <div class="timeline-node">
+                        <div class="timeline-dot"></div>
+                        <p class="body-text" style="font-size: 22px; font-weight: 600;">2020</p>
+                        <p class="body-text" style="font-size: 16px;">CareShield</p>
+                    </div>
+                    <div class="timeline-node">
+                        <div class="timeline-dot"></div>
+                        <p class="body-text" style="font-size: 22px; font-weight: 600;">2025</p>
+                        <p class="body-text" style="font-size: 16px;">SA 55关闭</p>
+                    </div>
+                </div>
+
+                <div class="timeline-columns reveal reveal-delay-2" style="height: 300px;">
+                    <div class="card-color pink" style="padding: 24px;">
+                        <h3 class="card-headline" style="font-size: 32px; margin-bottom: 4px;">退休：终身入息</h3>
+                        <p class="body-text" style="font-size: 18px; line-height: 1.4;">
+                            1955年设立CPF ｜ 2009年引入CPF LIFE终身入息计划。从传统的单笔提取储蓄发展为终身年金安全保障。
+                        </p>
+                    </div>
+                    <div class="card-color lemon" style="padding: 24px;">
+                        <h3 class="card-headline" style="font-size: 32px; margin-bottom: 4px;">住房：自有资产</h3>
+                        <p class="body-text" style="font-size: 18px; line-height: 1.4;">
+                            1968年起允许动用公积金购买组屋。公积金制度兼具退休储备与解决基础民生住房需求的双重功能。
+                        </p>
+                    </div>
+                    <div class="card-color blush" style="padding: 24px;">
+                        <h3 class="card-headline" style="font-size: 32px; margin-bottom: 4px;">医疗：终身护航</h3>
+                        <p class="body-text" style="font-size: 18px; line-height: 1.4;">
+                            1984年设立保健储蓄，2015年升级为全民终身健保（MediShield Life），2020年推出终身护保（CareShield Life），保障全覆盖。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chrome-footer">
+                <span>新加坡中央公积金（CPF）制度全景</span>
+                <span>2026.7.2 审核</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 4: 账户结构 -->
+    <section class="slide" data-label="账户结构">
+        <div class="slide-inner">
+            <div class="chrome-eyebrow">ACCOUNT STRUCTURE</div>
+            <div class="chrome-pagedot">IV</div>
+            
+            <div class="slide-content">
+                <h2 class="section-headline reveal">账户结构：<em>普通会员的四大功能账户</em></h2>
+                <div class="grid-4 reveal reveal-delay-1" style="height: 520px;">
+                    <!-- OA -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="pill blush">OA ｜ 普通账户</div>
+                            <div class="numeral-hero" style="font-size: 96px; color: var(--ink);">2.5%</div>
+                        </div>
+                        <div>
+                            <h3 class="card-headline" style="font-size: 28px; margin-bottom: 8px;">主要用途：购房与教育</h3>
+                            <p class="body-text" style="font-size: 18px; line-height: 1.4;">
+                                用于购买房产、支付学费、购买大东方定期寿险（DPS）及合规投资计划（CPFIS）。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- SA -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="pill pink">SA ｜ 特别账户</div>
+                            <div class="numeral-hero" style="font-size: 96px; color: var(--ink);">4.0%</div>
+                        </div>
+                        <div>
+                            <h3 class="card-headline" style="font-size: 28px; margin-bottom: 8px;">主要用途：养老储备</h3>
+                            <p class="body-text" style="font-size: 18px; line-height: 1.4;">
+                                专为退休储备。注：自2025年1月起，年满55岁会员的特别账户（SA）将正式关闭。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- MA -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="pill sage">MA ｜ 保健储蓄</div>
+                            <div class="numeral-hero" style="font-size: 96px; color: var(--ink);">4.0%</div>
+                        </div>
+                        <div>
+                            <h3 class="card-headline" style="font-size: 28px; margin-bottom: 8px;">主要用途：医疗保险</h3>
+                            <p class="body-text" style="font-size: 18px; line-height: 1.4;">
+                                个人医疗储蓄。用于支付个人/家属住院治疗费、重疾险保费以及特定门诊支出。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- RA -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="pill lemon">RA ｜ 退休账户</div>
+                            <div class="numeral-hero" style="font-size: 96px; color: var(--ink);">4.0%</div>
+                        </div>
+                        <div>
+                            <h3 class="card-headline" style="font-size: 28px; margin-bottom: 8px;">主要用途：年金终身领</h3>
+                            <p class="body-text" style="font-size: 18px; line-height: 1.4;">
+                                55岁新创设。对接CPF LIFE，作为未来按月领取退休保障金的唯一源泉本金。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chrome-footer">
+                <span>新加坡中央公积金（CPF）制度全景 ｜ 2025.1 起 SA 会员55岁自动关闭</span>
+                <span>2026.7.2 审核</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 5: 利息计算 -->
+    <section class="slide" data-label="利息计算">
+        <div class="slide-inner">
+            <div class="chrome-eyebrow">INTEREST RATES</div>
+            <div class="chrome-pagedot">V</div>
+            
+            <div class="slide-content">
+                <h2 class="section-headline reveal">高额利息：<em>如何计算、政府如何保证</em></h2>
+                <div class="grid-2 reveal reveal-delay-1" style="height: 520px;">
+                    <!-- Image Card on left -->
+                    <div class="card-soft" style="align-items: center; justify-content: center; overflow: hidden; padding: 24px;">
+                        <img src="resources/images/extra_interest.jpeg" alt="CPF Extra Interest Structure" onerror="this.onerror=null; this.src='resources/images/fallback.svg';" style="width: 100%; height: 100%; object-fit: contain; border-radius: 20px;">
+                    </div>
+                    
+                    <!-- Text explanation on right -->
+                    <div class="card-color blush" style="padding: 48px;">
+                        <div>
+                            <div class="pill white-border">EXTRA INTEREST</div>
+                            <h3 class="card-headline" style="font-size: 38px;">阶梯额外利息（Extra Interest）</h3>
+                            <div style="margin-top: 16px; display: flex; flex-direction: column; gap: 16px;">
+                                <p class="body-text" style="color: var(--ink); font-size: 22px;">
+                                    <strong>55岁以下：</strong>首 <strong>$60,000</strong> 获额外 <strong>+1%</strong> 利率。
+                                </p>
+                                <p class="body-text" style="color: var(--ink); font-size: 22px;">
+                                    <strong>55岁以上：</strong>首 <strong>$30,000</strong> 获额外 <strong>+2%</strong>；次 <strong>$30,000</strong> 获额外 <strong>+1%</strong>。
+                                </p>
+                                <p class="body-text" style="font-size: 16px; color: var(--ink-soft); line-height: 1.3;">
+                                    *注：OA计息部分均上限$20k。额外利息默认存入SA或RA。
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div style="border-top: 1.5px solid var(--rule-medium); padding-top: 20px; margin-top: 20px;">
+                            <p class="body-text" style="color: var(--ink); font-size: 20px; line-height: 1.5;">
+                                <strong>利率下限保障：</strong>OA下限 <strong>2.5%</strong>，SA/MA/RA下限 <strong>4.0%</strong>。挂钩国债等市场利率并实行按季检讨，政府兜底，确保利率只会更高、绝不更低。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chrome-footer">
+                <span>新加坡中央公积金（CPF）制度全景 ｜ HDB房贷优惠利率为 OA + 0.1% = 2.6%</span>
+                <span>2026.7.2 审核 ｜ 估算值</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 6: 缴费与分配 -->
+    <section class="slide" data-label="缴费与分配">
+        <div class="slide-inner">
+            <div class="chrome-eyebrow">CONTRIBUTIONS</div>
+            <div class="chrome-pagedot">VI</div>
+            
+            <div class="slide-content">
+                <h2 class="section-headline reveal">缴费与分配：<em>雇主、雇员的共同积累</em></h2>
+                <div class="grid-3 reveal reveal-delay-1" style="height: 520px;">
+                    <!-- 缴费比例 -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="pill pink">RATES</div>
+                            <div class="numeral-hero" style="font-size: 110px; color: var(--ink);">37%</div>
+                        </div>
+                        <div>
+                            <h3 class="card-headline" style="font-size: 32px;">缴费比例（≤55岁）</h3>
+                            <p class="body-text" style="font-size: 20px; line-height: 1.5;">
+                                雇员自缴 <strong>20%</strong>，雇主承担 <strong>17%</strong>。合计37%强缴。随年龄增加逐步降低总比例。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 缴纳限额 -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="pill lemon">CEILING</div>
+                            <div class="numeral-hero" style="font-size: 110px; color: var(--ink);">$8k</div>
+                        </div>
+                        <div>
+                            <h3 class="card-headline" style="font-size: 32px;">月薪封顶顶限</h3>
+                            <p class="body-text" style="font-size: 20px; line-height: 1.5;">
+                                2026年起，月薪强缴顶限调整至 <strong>$8,000</strong> 封顶，年度缴款最高顶限为 <strong>$37,740</strong>。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 分配原则 -->
+                    <div class="card-color sage">
+                        <div>
+                            <div class="pill white-border">ALLOCATION</div>
+                            <h3 class="card-headline" style="font-size: 36px;">向养老和医疗倾斜</h3>
+                        </div>
+                        <div style="display: flex; flex-direction: column; gap: 16px;">
+                            <p class="body-text" style="color: var(--ink); font-size: 18px; line-height: 1.4;">
+                                <strong>年轻时：</strong>大比例流入普通账户（OA），用于购房还贷与教育。
+                            </p>
+                            <p class="body-text" style="color: var(--ink); font-size: 18px; line-height: 1.4;">
+                                <strong>年长时：</strong>重点分配进入 SA/RA 与医疗账户（MA），先扣医疗，再扣养老，后补住房。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chrome-footer">
+                <span>新加坡中央公积金（CPF）制度全景 ｜ 2026 缴费大纲</span>
+                <span>2026.7.2 审核</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 7: 不同身份缴费 -->
+    <section class="slide" data-label="身份差异">
+        <div class="slide-inner">
+            <div class="chrome-eyebrow">ELIGIBILITY</div>
+            <div class="chrome-pagedot">VII</div>
+            
+            <div class="slide-content">
+                <h2 class="section-headline reveal">不同身份怎么缴：<em>雇员 / 自雇者 / 平台工作者</em></h2>
+                <div class="grid-3 reveal reveal-delay-1" style="height: 520px;">
+                    <!-- 雇员 -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="numeral-step">i.</div>
+                            <h3 class="card-headline">普通全职雇员</h3>
+                        </div>
+                        <p class="body-text">
+                            雇主强制代扣代缴 <strong>37%</strong>（≤55岁），雇主必须于下个月 <strong>14日</strong> 之前存入账户，否则面临每日 <strong>1.5%</strong> 罚息。
+                        </p>
+                    </div>
+
+                    <!-- 自雇人士 -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="numeral-step">ii.</div>
+                            <h3 class="card-headline">自雇人士（SEP）</h3>
+                        </div>
+                        <p class="body-text">
+                            只要年净贸易收入（NTI）超过 <strong>$6,000</strong>，仅强制要求缴纳保健储蓄账户（MA），另外的 OA/SA 可自愿填补。
+                        </p>
+                    </div>
+
+                    <!-- 平台工作者 -->
+                    <div class="card-color pink">
+                        <div>
+                            <div class="numeral-step" style="color: var(--ink);">iii.</div>
+                            <h3 class="card-headline">平台工作者（Platform Workers）</h3>
+                        </div>
+                        <p class="body-text" style="color: var(--ink);">
+                            2025年起全面纳入缴费网。1995年及以后出生者强制，用5年时间逐步过渡到全额 <strong>37%</strong> 标准。政府将提供过渡期补贴（PCTS）。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chrome-footer">
+                <span>新加坡中央公积金（CPF）制度全景</span>
+                <span>2026.7.2 审核</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 8: 退休存款三档 -->
+    <section class="slide" data-label="退休三档">
+        <div class="slide-inner">
+            <div class="chrome-eyebrow">RETIREMENT</div>
+            <div class="chrome-pagedot">VIII</div>
+            
+            <div class="slide-content">
+                <h2 class="section-headline reveal">退休存款三档：<em>BRS ｜ FRS ｜ ERS</em></h2>
+                <div class="grid-2 reveal reveal-delay-1" style="height: 520px;">
+                    <!-- Left: Text breakdown -->
+                    <div class="card-soft" style="padding: 48px;">
+                        <div>
+                            <div class="pill pink">THREE TIER RESERVES</div>
+                            <div style="display: flex; flex-direction: column; gap: 20px; margin-top: 16px;">
+                                <p class="body-text">
+                                    <strong>BRS 基本退休存款：$110,200</strong><br>
+                                    适合名下有自住房可作抵押者，月领约 <strong>$950</strong>。
+                                </p>
+                                <p class="body-text">
+                                    <strong>FRS 全额退休存款：$220,400</strong><br>
+                                    标准标杆基准（= 2 × BRS），无房者强制提留，月领约 <strong>$1,780</strong>。
+                                </p>
+                                <p class="body-text">
+                                    <strong>ERS 超额退休存款：$440,800</strong><br>
+                                    2025年起上调为 4 × BRS，允许注入更多，月领最高可达 <strong>$3,440</strong>。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Right: SVG generated chart -->
+                    <div class="card-soft" style="align-items: center; justify-content: center; padding: 24px;">
+                        <img class="chart" role="chart" src="resources/charts/retirement-sums.svg" alt="FRS (全额退休存款) 设为 $220,400，是公积金会员最核心的退休储蓄基准标杆。" style="width: 600px; height: 375px; max-width: none; max-height: none;">
+                    </div>
+                </div>
+            </div>
+
+            <div class="chrome-footer">
+                <span>CPF LIFE 2026 标准计划男会员55岁口径估算</span>
+                <span>2026.7.2 审核 ｜ 估算值</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 9: 55岁能取多少 & 4个年龄 -->
+    <section class="slide" data-label="年龄别混淆">
+        <div class="slide-inner">
+            <div class="chrome-eyebrow">AGE MILESTONES</div>
+            <div class="chrome-pagedot">IX</div>
+            
+            <div class="slide-content">
+                <h2 class="section-headline reveal">55岁起提现：<em>四大年龄千万别搞混</em></h2>
+                <div class="grid-2 reveal reveal-delay-1" style="height: 520px;">
+                    <!-- Extract options -->
+                    <div class="card-color blush" style="padding: 40px;">
+                        <h3 class="card-headline">55岁提现三大通道</h3>
+                        <div style="display: flex; flex-direction: column; gap: 16px; margin-top: 16px;">
+                            <p class="body-text" style="color: var(--ink);">
+                                <strong>① 无条件提取</strong>：任何人满55岁均可直接取现 <strong>$5,000</strong>。
+                            </p>
+                            <p class="body-text" style="color: var(--ink);">
+                                <strong>② 预留FRS提留</strong>：RA保留满额全额退休金后，余额可全数提现。
+                            </p>
+                            <p class="body-text" style="color: var(--ink);">
+                                <strong>③ 屋契抵押提取</strong>：房产契约覆盖满95岁，预留BRS后，超出部分可随时提取。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Mile stones -->
+                    <div class="card-soft" style="padding: 40px;">
+                        <h3 class="card-headline">认清四个关键时间节点</h3>
+                        <div style="display: flex; flex-direction: column; gap: 16px; margin-top: 16px;">
+                            <p class="body-text">
+                                <strong>55 岁：</strong>自主开始提取 ｜ 特别账户（SA）永久关闭。
+                            </p>
+                            <p class="body-text">
+                                <strong>64 岁：</strong>法定退休年龄（2026.7.1生效，由63升至64岁）。
+                            </p>
+                            <p class="body-text">
+                                <strong>65 岁：</strong>起领 CPF LIFE 年金（1958后可提20% RA，扣除前$5k）。
+                            </p>
+                            <p class="body-text">
+                                <strong>69 岁：</strong>重新雇佣限期（2026.7.1生效，由68升至69岁）。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chrome-footer">
+                <span>64/69岁由MOM雇佣关系界定，55/65岁由CPF财务界定</span>
+                <span>2026.7.2 审核</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 10: CPF LIFE 终身入息 -->
+    <section class="slide" data-label="终身年金">
+        <div class="slide-inner">
+            <div class="chrome-eyebrow">CPF LIFE</div>
+            <div class="chrome-pagedot">X</div>
+            
+            <div class="slide-content">
+                <h2 class="section-headline reveal">CPF LIFE：<em>公积金终身入息计划</em></h2>
+                <div class="grid-3 reveal reveal-delay-1" style="height: 520px;">
+                    <!-- Standard -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="pill lemon">STANDARD</div>
+                            <h3 class="card-headline">标准计划 (默认)</h3>
+                        </div>
+                        <p class="body-text">
+                            月领款额最高。退休账户 RA 全额作为保费，身后留下剩余本金作为遗产分配给受益人。
+                        </p>
+                    </div>
+
+                    <!-- Basic -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="pill blush">BASIC</div>
+                            <h3 class="card-headline">基本计划 (旧式)</h3>
+                        </div>
+                        <p class="body-text">
+                            月领额较低。较少资金进入寿险大池子，身后留给后代继承的遗产数额相对标准计划更多。
+                        </p>
+                    </div>
+
+                    <!-- Escalating -->
+                    <div class="card-color pink">
+                        <div>
+                            <div class="pill white-border">ESCALATING</div>
+                            <h3 class="card-headline">递增计划 (抗通胀)</h3>
+                        </div>
+                        <p class="body-text" style="color: var(--ink);">
+                            初始月领额较低，但<strong>每年固定按 +2% 递增</strong>。针对未来长期高通胀环境而特别量身定制。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chrome-footer">
+                <span>可选延迟至70岁开始领取，每延一年月领多约 +7%，上限 +35%</span>
+                <span>2026.7.2 审核 ｜ 估算值</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 11: 其它养老计划 -->
+    <section class="slide" data-label="以房养老">
+        <div class="slide-inner">
+            <div class="chrome-eyebrow">RETIREMENT SUPPORT</div>
+            <div class="chrome-pagedot">XI</div>
+            
+            <div class="slide-content">
+                <h2 class="section-headline reveal">其他养老支持：<em>多样化的安全网与以房养老</em></h2>
+                <div class="grid-3 reveal reveal-delay-1" style="height: 520px;">
+                    <!-- RSS -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="numeral-step">i.</div>
+                            <h3 class="card-headline">退休存款计划 (RSS)</h3>
+                        </div>
+                        <p class="body-text">
+                            CPF LIFE 实施前的旧领款机制，只按月支付直到 RA 账户余额耗尽为止，不具有终身领取的性质。
+                        </p>
+                    </div>
+
+                    <!-- LBS -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="numeral-step">ii.</div>
+                            <h3 class="card-headline">屋契回购计划 (LBS)</h3>
+                        </div>
+                        <p class="body-text">
+                            将部分组屋剩余屋契卖回给建屋局（HDB），变现后款项强制存入退休账户（RA），转换为终身年金流。
+                        </p>
+                    </div>
+
+                    <!-- SHB -->
+                    <div class="card-color lemon">
+                        <div>
+                            <div class="numeral-step" style="color: var(--ink);">iii.</div>
+                            <h3 class="card-headline">银发安居花红 (SHB)</h3>
+                        </div>
+                        <p class="body-text" style="color: var(--ink);">
+                            老年人主动大房换小房，将售房多余款项填补公积金 RA，政府最高匹配赠送高达 <strong>$30,000</strong> 的无偿现金红利。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chrome-footer">
+                <span>新加坡中央公积金（CPF）制度全景</span>
+                <span>2026.7.2 审核</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 12: 医疗三支柱 -->
+    <section class="slide" data-label="医疗三支柱">
+        <div class="slide-inner">
+            <div class="chrome-eyebrow">HEALTHCARE</div>
+            <div class="chrome-pagedot">XII</div>
+            
+            <div class="slide-content">
+                <h2 class="section-headline reveal">医疗三支柱：<em>防范病痛，终身呵护</em></h2>
+                <div class="grid-3 reveal reveal-delay-1" style="height: 520px;">
+                    <!-- MediSave -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="pill sage">MEDISAVE ｜ 保健储蓄</div>
+                            <h3 class="card-headline">保健储蓄账户 (MA)</h3>
+                        </div>
+                        <p class="body-text">
+                            个人医疗专项储蓄。2026年基本保健存款上限 <strong>BHS = $79,000</strong>（65岁后冻结封顶）。超额利息自动流转至普通或退休账户。
+                        </p>
+                    </div>
+
+                    <!-- MediShield Life -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="pill pink">MEDISHIELD LIFE ｜ 终身健保</div>
+                            <h3 class="card-headline">全民重疾住院保险</h3>
+                        </div>
+                        <p class="body-text">
+                            官方强制全民重疾险。保至终身、无视任何既往症。保费直接由 MA 支付。
+                        </p>
+                    </div>
+
+                    <!-- CareShield Life -->
+                    <div class="card-color blush">
+                        <div>
+                            <div class="pill white-border">CARESHIELD LIFE ｜ 终身护保</div>
+                            <h3 class="card-headline">重度失能长期护理险</h3>
+                        </div>
+                        <p class="body-text" style="color: var(--ink);">
+                            重度失能（如无法独立进食/洗浴等）终身每月发放现金援助。保费须缴纳到 <strong>67 岁</strong>，由 MA 划扣。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chrome-footer">
+                <span>新加坡中央公积金（CPF）制度全景 ｜ BHS 2026 顶限</span>
+                <span>2026.7.2 审核</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 13: 医疗补充 -->
+    <section class="slide" data-label="医疗补充">
+        <div class="slide-inner">
+            <div class="chrome-eyebrow">HEALTHCARE EXTENSIONS</div>
+            <div class="chrome-pagedot">XIII</div>
+            
+            <div class="slide-content">
+                <h2 class="section-headline reveal">医疗延伸保障：<em>多元医疗保障安全网</em></h2>
+                <div class="grid-3 reveal reveal-delay-1" style="height: 520px;">
+                    <!-- IP -->
+                    <div class="card-color pink">
+                        <div>
+                            <div class="pill white-border">IP ｜ 综合健保</div>
+                            <h3 class="card-headline">私人商业补充保险</h3>
+                        </div>
+                        <p class="body-text" style="color: var(--ink);">
+                            在官方终身健保基础上，升级报销私立医院或政府医院 A/B1 级病房。可用 MA 账户额度在特定限额内冲抵保费。
+                        </p>
+                    </div>
+
+                    <!-- Flexi-MediSave -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="pill sage">FLEXI-MEDISAVE</div>
+                            <h3 class="card-headline">乐龄特许门诊报销</h3>
+                        </div>
+                        <p class="body-text">
+                            60岁及以上乐龄人士专享，每年最高可报销 <strong>$400</strong> 门诊费用。此外还设有 ElderFund 乐龄基金等，补助大东方保单。
+                        </p>
+                    </div>
+
+                    <!-- MediFund -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="pill blush">MEDIFUND ｜ 保健基金</div>
+                            <h3 class="card-headline">政府官方最后安全网</h3>
+                        </div>
+                        <p class="body-text">
+                            属于卫生部（MOH）管理、非公积金直属。专门针对极度贫困者，在医疗保险及其他福利均告用尽后的垫底援助。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chrome-footer">
+                <span>新加坡中央公积金（CPF）制度全景</span>
+                <span>2026.7.2 审核</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 14: 住房计划 -->
+    <section class="slide" data-label="购房规则">
+        <div class="slide-inner">
+            <div class="chrome-eyebrow">HOUSING PLAN</div>
+            <div class="chrome-pagedot">XIV</div>
+            
+            <div class="slide-content">
+                <h2 class="section-headline reveal">用 CPF 购房：<em>房契规则与本息退还机制</em></h2>
+                <div class="grid-2 reveal reveal-delay-1" style="height: 520px;">
+                    <!-- Singapore HDB Image left -->
+                    <div class="card-soft" style="align-items: center; justify-content: center; overflow: hidden; padding: 24px;">
+                        <img src="resources/images/singapore_hdb.png" alt="Singapore HDB Housing" onerror="this.onerror=null; this.src='resources/images/fallback.svg';" style="width: 100%; height: 100%; object-fit: contain; border-radius: 20px;">
+                    </div>
+                    
+                    <!-- Text right -->
+                    <div class="card-color lemon" style="padding: 40px;">
+                        <div>
+                            <div class="pill white-border" contenteditable="true">HOUSING LIMITS</div>
+                            <h3 class="card-headline" contenteditable="true">津贴、限额与退回机制</h3>
+                        </div>
+                        <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 10px;">
+                            <p class="body-text" contenteditable="true" style="color: var(--ink); font-size: 18px; line-height: 1.45;">
+                                <strong>置业津贴：</strong>用 OA 购房还贷（公共/私宅均可），关联建屋局 <strong>EHG 津贴</strong>（家庭最高 <strong>$120,000</strong>、单身最高 <strong>$60,000</strong>，非 CPF 资金）。
+                            </p>
+                            <p class="body-text" contenteditable="true" style="color: var(--ink); font-size: 18px; line-height: 1.45;">
+                                <strong>两道限额（由贷款类型决定）：</strong><br>
+                                • <strong>HDB 贷款</strong>：新组屋（BTO等）不设限，转售组屋封顶在估值限额 VL（购价与估值取低），超额须用现金。<br>
+                                • <strong>银行贷款</strong>（组屋/私宅通用）：达 VL 后须留存 BRS 才能继续续用至提取限额 WL（VL 的 <strong>120%</strong>），超额须用现金。*屋契须覆盖最年轻买家至 <strong>95 岁</strong>。
+                            </p>
+                            <p class="body-text" contenteditable="true" style="color: var(--ink); font-size: 18px; line-height: 1.45;">
+                                <strong>卖房强制退款 (P+I)：</strong>房产售出时，曾动用的公积金<strong>本金 + 2.5% 应计利息（P+I）</strong>必须原路退回 CPF ——这是「到手现金变少」的最常见主因；55岁后优先回补 RA。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chrome-footer">
+                <span>配合最高 $120k 的 EHG 购房津贴（建屋局提供，非CPF）</span>
+                <span>2026.7.2 审核</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 15: HPS 房贷险 -->
+    <section class="slide" data-label="房贷险">
+        <div class="slide-inner">
+            <div class="chrome-eyebrow">HOUSING PROTECTION</div>
+            <div class="chrome-pagedot">XV</div>
+            
+            <div class="slide-content">
+                <h2 class="section-headline reveal">HPS 房屋保障计划：<em>房贷还款的护航利器</em></h2>
+                <div class="grid-3 reveal reveal-delay-1" style="height: 520px;">
+                    <!-- 递减保险 -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="pill pink">MORTGAGE INSURANCE</div>
+                            <h3 class="card-headline">房贷递减保险</h3>
+                        </div>
+                        <p class="body-text">
+                            投保人因身故、罹患绝症或终身全残导致失去还贷能力时，公积金局将负责直接<strong>替其偿还剩余全部未清房贷</strong>。
+                        </p>
+                    </div>
+
+                    <!-- 强制范围 -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="pill lemon">MANDATORY</div>
+                            <h3 class="card-headline">强制投保条件</h3>
+                        </div>
+                        <p class="body-text">
+                            任何<strong>动用普通账户（OA）偿还组屋月供的人士必须投保</strong>。仅针对 HDB 组屋有效（私宅/EC等非组屋不在其承保圈内）。
+                        </p>
+                    </div>
+
+                    <!-- 保费与豁免 -->
+                    <div class="card-color sage">
+                        <div>
+                            <div class="pill white-border">PREMIUMS</div>
+                            <h3 class="card-headline">保费与替代方案</h3>
+                        </div>
+                        <p class="body-text" style="color: var(--ink);">
+                            保费每年从 OA 账户中自动扣除。若手头持有具备等效足额保额的私人商业寿险（如終身或定期寿险等），<strong>可申请免费豁免</strong>。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chrome-footer">
+                <span>保期至 65 岁或贷款结清（以较早者为准），全户保额合计需 ≥100%</span>
+                <span>2026.7.2 审核</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 16: CPF 教育计划 -->
+    <section class="slide" data-label="教育计划">
+        <div class="slide-inner">
+            <div class="chrome-eyebrow">EDUCATION SCHEME</div>
+            <div class="chrome-pagedot">XVI</div>
+            
+            <div class="slide-content">
+                <h2 class="section-headline reveal">CPF 教育计划：<em>借用 OA 储蓄支付学费</em></h2>
+                <div class="grid-3 reveal reveal-delay-1" style="height: 520px;">
+                    <!-- 适用 -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="numeral-step">i.</div>
+                            <h3 class="card-headline">大专教育资助</h3>
+                        </div>
+                        <p class="body-text">
+                            允许动用个人的<strong>普通账户（OA）累积存款</strong>支付本人、子女或配偶在本地公立全日制高等学府（大专/大学）的学费。
+                        </p>
+                    </div>
+
+                    <!-- 还款 -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="numeral-step">ii.</div>
+                            <h3 class="card-headline">强制现金偿还</h3>
+                        </div>
+                        <p class="body-text">
+                            毕业后的一年起，借款的学生<strong>必须以现金分期</strong>连本带利（按 2.5% OA利率计算利息）归还至持有人原公积金普通账户。
+                        </p>
+                    </div>
+
+                    <!-- 本质 -->
+                    <div class="card-color blush">
+                        <div>
+                            <div class="numeral-step" style="color: var(--ink);">iii.</div>
+                            <h3 class="card-headline">向未来养老借款</h3>
+                        </div>
+                        <p class="body-text" style="color: var(--ink);">
+                            本质是「向未来退休金借调本金」。动用期内持有人会损失原有复利效应，毕业还贷期最长为 12 年，执行前应权衡。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chrome-footer">
+                <span>新加坡中央公积金（CPF）制度全景</span>
+                <span>2026.7.2 审核</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 17: 自愿增值 -->
+    <section class="slide" data-label="自愿增值">
+        <div class="slide-inner">
+            <div class="chrome-eyebrow">TOP-UPS</div>
+            <div class="chrome-pagedot">XVII</div>
+            
+            <div class="slide-content">
+                <h2 class="section-headline reveal">自愿增值填补：<em>合法、不可逆地提升复利</em></h2>
+                <div class="grid-3 reveal reveal-delay-1" style="height: 520px;">
+                    <!-- RSTU -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="pill pink">RSTU</div>
+                            <h3 class="card-headline">退休存款填补计划</h3>
+                        </div>
+                        <p class="body-text">
+                            现金填补本人和家人 SA/RA。<strong>每年享受最高 $8k (本人) + $8k (家人) 个人所得税减免</strong>。填补额度不可逆，无法再取现。
+                        </p>
+                    </div>
+
+                    <!-- VC -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="pill lemon">VC &amp; VC-MA</div>
+                            <h3 class="card-headline">自愿缴交三账户</h3>
+                        </div>
+                        <p class="body-text">
+                            可自愿往三账户（OA/SA/MA）或单笔只充填保健储蓄（VC-MA），上限受限于年度最高上限 <strong>$37,740</strong> 和 BHS。
+                        </p>
+                    </div>
+
+                    <!-- VHR -->
+                    <div class="card-color sage">
+                        <div>
+                            <div class="pill white-border">VHR</div>
+                            <h3 class="card-headline">自愿房屋还款</h3>
+                        </div>
+                        <p class="body-text" style="color: var(--ink);">
+                            可以在卖房前通过公积金线上通道<strong>提前全额或部分退还当初购房动用的 OA 本金和利息</strong>，瞬间恢复 2.5% 复利滚存。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chrome-footer">
+                <span>RSTU 减税填补额度上限为当年全额退休存款额 FRS</span>
+                <span>2026.7.2 审核</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 18: 政府配对与补贴 -->
+    <section class="slide" data-label="政府补贴">
+        <div class="slide-inner">
+            <div class="chrome-eyebrow">GOVERNMENT MATCHING</div>
+            <div class="chrome-pagedot">XVIII</div>
+            
+            <div class="slide-content">
+                <h2 class="section-headline reveal">政府红利：<em>公民可拿的免费配对与金钱加码</em></h2>
+                <div class="grid-3 reveal reveal-delay-1" style="height: 520px;">
+                    <!-- MRSS & MMSS -->
+                    <div class="card-color blush">
+                        <div>
+                            <div class="pill white-border">MATCHING</div>
+                            <h3 class="card-headline">配对支持计划</h3>
+                        </div>
+                        <div style="display: flex; flex-direction: column; gap: 12px;">
+                            <p class="body-text" style="color: var(--ink); font-size: 18px; line-height: 1.4;">
+                                <strong>MRSS 退休配对：</strong>针对低存款乐龄会员，政府进行 1:1 填补配对，年上限 <strong>$2,000</strong>，终身 $20,000。
+                            </p>
+                            <p class="body-text" style="color: var(--ink); font-size: 18px; line-height: 1.4;">
+                                <strong>MMSS 保健配对：</strong>55-70岁MA不足者填补配对，年上限 <strong>$1,000</strong>（2026-2030 试点）。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- WIS & Silver -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="pill lemon">WIS &amp; SILVER</div>
+                            <h3 class="card-headline">在职与乐龄补贴</h3>
+                        </div>
+                        <div style="display: flex; flex-direction: column; gap: 12px;">
+                            <p class="body-text" style="font-size: 18px; line-height: 1.4;">
+                                <strong>WIS 就业入息补助：</strong>30岁+在职中低薪者可获额外补贴，年最高达 <strong>$4,900</strong>。
+                            </p>
+                            <p class="body-text" style="font-size: 18px; line-height: 1.4;">
+                                <strong>银发补贴：</strong>65岁及以上低收入老年，按季度自动划拨现金福利。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Majulah -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="pill pink">MAJULAH</div>
+                            <h3 class="card-headline">共同前进配套</h3>
+                        </div>
+                        <p class="body-text">
+                            针对 1973 年及之前出生的「建国/独立一代」及「中间一代」公民会员进行的一次性养老金与医疗专项填补配套。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chrome-footer">
+                <span>注：以上大部分补贴配对红利计划「仅限新加坡公民」参与享受</span>
+                <span>2026.7.2 审核 ｜ 估算值</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 19: 投资计划 CPFIS & SRS -->
+    <section class="slide" data-label="公积金投资">
+        <div class="slide-inner">
+            <div class="chrome-eyebrow">INVESTMENT</div>
+            <div class="chrome-pagedot">XIX</div>
+            
+            <div class="slide-content">
+                <h2 class="section-headline reveal">公积金投资计划：<em>自主理财与税收优待储蓄</em></h2>
+                <div class="grid-2 reveal reveal-delay-1" style="height: 520px;">
+                    <!-- CPFIS -->
+                    <div class="card-soft" style="padding: 40px;">
+                        <h3 class="card-headline">公积金投资计划 (CPFIS)</h3>
+                        <p class="body-text" style="margin-bottom: 20px;">
+                            满足起投资最低保留额门槛后，可用多余公积金自行投资公募基金、蓝筹股票或国债，盈亏自负。
+                        </p>
+                        <div style="border-top: 1px dashed var(--rule-soft); padding-top: 20px;">
+                            <p class="body-text">
+                                <strong>门槛：</strong>OA账户必须强行<strong>保留 $20,000</strong>、SA账户必须强行<strong>保留 $40,000</strong> 基础后方可开启理财。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- SRS -->
+                    <div class="card-color blush" style="padding: 40px;">
+                        <h3 class="card-headline">退休辅助计划 (SRS)</h3>
+                        <p class="body-text" style="color: var(--ink); margin-bottom: 20px;">
+                            财政部税收优惠体系下的自愿私人理财储备。<strong>SRS 非公积金（CPF）</strong>，由三大银行运营。
+                        </p>
+                        <div style="border-top: 1.5px solid var(--rule-medium); padding-top: 20px;">
+                            <p class="body-text" style="color: var(--ink);">
+                                <strong>上限：</strong>公民/PR每年上限 <strong>$15,300</strong>（全额抵税）。退休取现阶段，仅有 <strong>50%</strong> 划入个人应税所得税率。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chrome-footer">
+                <span>新加坡中央公积金（CPF）制度全景</span>
+                <span>2026.7.2 审核</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 20: 保险地图 -->
+    <section class="slide" data-label="保险地图">
+        <div class="slide-inner">
+            <div class="chrome-eyebrow">INSURANCE MAP</div>
+            <div class="chrome-pagedot">XX</div>
+            
+            <div class="slide-content">
+                <h2 class="section-headline reveal">保险地图：<em>看清 CPF 体系内的安全网</em></h2>
+                <div class="grid-3 reveal reveal-delay-1" style="height: 520px;">
+                    <!-- 健康医疗 -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="pill sage">HEALTH &amp; MEDICAL</div>
+                            <h3 class="card-headline">医疗与大病住院险</h3>
+                        </div>
+                        <p class="body-text">
+                            包含强制重疾住院险 <strong>MediShield Life</strong>、商业升级版私人住院附加险 <strong>IP</strong>，以及重度失能护理险 <strong>CareShield Life</strong>。
+                        </p>
+                    </div>
+
+                    <!-- 寿险 -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="pill pink">LIFE INSURANCE</div>
+                            <h3 class="card-headline">寿险与定期险保障</h3>
+                        </div>
+                        <p class="body-text">
+                            以 <strong>DPS 家属保障计划</strong>为主，作为首份工作启动时的标配自动重疾/定期寿险投保方案（见下页详情）。
+                        </p>
+                    </div>
+
+                    <!-- 房贷险 -->
+                    <div class="card-color lemon">
+                        <div>
+                            <div class="pill white-border">MORTGAGE</div>
+                            <h3 class="card-headline">房屋还贷安全伞</h3>
+                        </div>
+                        <p class="body-text" style="color: var(--ink);">
+                            以 <strong>HPS 房屋保障计划</strong>为主。在发生不测或丧失工作还房贷能力时，公积金局直接把剩余组屋房贷本息抹平。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chrome-footer">
+                <span>新加坡中央公积金（CPF）制度全景 ｜ 五大支柱</span>
+                <span>2026.7.2 审核</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 21: DPS 家属保障计划 -->
+    <section class="slide" data-label="定期寿险">
+        <div class="slide-inner">
+            <div class="chrome-eyebrow">DEPENDENTS' PROTECTION</div>
+            <div class="chrome-pagedot">XXI</div>
+            
+            <div class="slide-content">
+                <h2 class="section-headline reveal">DPS 家属保障计划：<em>极低保费的随身定期寿险</em></h2>
+                <div class="grid-3 reveal reveal-delay-1" style="height: 520px;">
+                    <!-- 特点 -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="numeral-step">i.</div>
+                            <h3 class="card-headline">随首笔缴款自动纳保</h3>
+                        </div>
+                        <p class="body-text">
+                            21-65岁新加坡公民和永久居民，在首次产生公积金缴交历史时，系统会<strong>自动帮其在后台自动纳保</strong>。
+                        </p>
+                    </div>
+
+                    <!-- 保额 -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="numeral-step">ii.</div>
+                            <h3 class="card-headline">阶段保额与极低保费</h3>
+                        </div>
+                        <p class="body-text">
+                            60岁前最高保额为 <strong>$70,000</strong>，60-65岁最高为 <strong>$55,000</strong>。保费极低，每年直接由 OA 划款，无现金压力。
+                        </p>
+                    </div>
+
+                    <!-- 承保 -->
+                    <div class="card-color pink">
+                        <div>
+                            <div class="numeral-step" style="color: var(--ink);">iii.</div>
+                            <h3 class="card-headline">大东方人寿独家运营</h3>
+                        </div>
+                        <p class="body-text" style="color: var(--ink);">
+                            由大东方人寿（Great Eastern Life）独家负责核保理赔运营，合约有效持续至2028年9月。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chrome-footer">
+                <span>⚠ 风险提示：DPS及HPS额度相对固定，买家需定期自检是否存有家庭保障硬缺口</span>
+                <span>2026.7.2 审核</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 22: 公积金受益人提名 -->
+    <section class="slide" data-label="公积金提名">
+        <div class="slide-inner">
+            <div class="chrome-eyebrow">CPF NOMINATION</div>
+            <div class="chrome-pagedot">XXII</div>
+            
+            <div class="slide-content">
+                <h2 class="section-headline reveal">身后规划：<em>公积金受益人提名（CPF Nomination）</em></h2>
+                <div class="grid-3 reveal reveal-delay-1" style="height: 520px;">
+                    <!-- 独立遗嘱 -->
+                    <div class="card-color blush">
+                        <div>
+                            <div class="pill white-border">INDEPENDENT</div>
+                            <h3 class="card-headline">独立于个人书面遗嘱</h3>
+                        </div>
+                        <p class="body-text" style="color: var(--ink);">
+                            公积金余额分发<strong>完全不受书面遗嘱管束</strong>。若没有专门办理公积金提名，身后余额会移交公共信托局按法定继承顺位扣费发放。
+                        </p>
+                    </div>
+
+                    <!-- 婚姻状态 -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="pill pink">MARRIAGE</div>
+                            <h3 class="card-headline">婚姻状态变更自动撤销</h3>
+                        </div>
+                        <p class="body-text">
+                            一旦<strong>结婚（登记），旧有受益人提名在法律上立即失效</strong>，必须重新进行提名，否则新婚配偶将是默认继承人。注：离婚不自动撤销。
+                        </p>
+                    </div>
+
+                    <!-- 提名范围 -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="pill sage">NOMINATION COVER</div>
+                            <h3 class="card-headline">在线两分钟极速办理</h3>
+                        </div>
+                        <p class="body-text">
+                            覆盖 OA/SA/RA/MA 余额及 CPF LIFE 剩保费。16岁起用 Singpass 在线选两个亲友远程见证。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chrome-footer">
+                <span>不覆盖 CPF 购入房产与 CPFIS 的外部自负盈亏投资项目</span>
+                <span>2026.7.2 审核</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 23: 外国人阶段 SRS -->
+    <section class="slide" data-label="外籍无公积金">
+        <div class="slide-inner">
+            <div class="chrome-eyebrow">FOREIGNERS STAGE</div>
+            <div class="chrome-pagedot">XXIII</div>
+            
+            <div class="slide-content">
+                <h2 class="section-headline reveal">外籍人士过渡：<em>尚未获得 PR / 公民身份时</em></h2>
+                <div class="grid-2 reveal reveal-delay-1" style="height: 520px;">
+                    <!-- 现状 -->
+                    <div class="card-soft" style="padding: 48px;">
+                        <div>
+                            <div class="pill pink">EP / SP / WP</div>
+                            <h3 class="card-headline" style="font-size: 42px; margin-top: 16px;">工作准证无公积金缴纳</h3>
+                        </div>
+                        <p class="body-text" style="font-size: 22px;">
+                            外籍员工及其所属企业<strong>完全无需缴纳公积金，亦不享有新加坡公积金的利息保障</strong>。所有薪资全部为全现金发放形式。
+                        </p>
+                    </div>
+
+                    <!-- 外籍SRS -->
+                    <div class="card-color lemon" style="padding: 48px;">
+                        <div>
+                            <div class="pill white-border">FOREIGNER SRS</div>
+                            <h3 class="card-headline" style="font-size: 42px; margin-top: 16px;">利用 SRS 实行超强避税</h3>
+                        </div>
+                        <p class="body-text" style="color: var(--ink); font-size: 22px;">
+                            在获得 PR 前，外籍人士唯一官方避税储蓄途径是 <strong>SRS 退休辅助计划</strong>。年缴款免税额高达 <strong>$35,700</strong>（大幅超过公民的$15,300上限）。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chrome-footer">
+                <span>外籍人士一旦获得 PR，CPF 的强制及自动扣款保障网将顺次拉开</span>
+                <span>2026.7.2 审核</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 24: 新 PR 渐进比例 -->
+    <section class="slide" data-label="新 PR 特别通道">
+        <div class="slide-inner">
+            <div class="chrome-eyebrow">NEW PR TRANSITION</div>
+            <div class="chrome-pagedot">XXIV</div>
+            
+            <div class="slide-content">
+                <h2 class="section-headline reveal">新 PR 前两年：<em>渐进比例与社保大门拉开</em></h2>
+                <div class="grid-3 reveal reveal-delay-1" style="height: 520px;">
+                    <!-- 比例 -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="pill blush">GRADUATED RATES</div>
+                            <h3 class="card-headline">渐进缴款比例</h3>
+                        </div>
+                        <div style="display: flex; flex-direction: column; gap: 12px;">
+                            <p class="body-text" style="font-size: 18px; line-height: 1.4;">
+                                <strong>第一年：</strong>雇主 4% + 雇员 5% = 合计 <strong>9%</strong>。
+                            </p>
+                            <p class="body-text" style="font-size: 18px; line-height: 1.4;">
+                                <strong>第二年：</strong>雇主 9% + 雇员 15% = 合计 <strong>24%</strong>。
+                            </p>
+                            <p class="body-text" style="font-size: 18px; line-height: 1.4;">
+                                <strong>第三年：</strong>彻底拉齐至全额 <strong>37%</strong> 比例（≤55岁）。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 自动大门 -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="pill sage">AUTO-TRIGGERS</div>
+                            <h3 class="card-headline">自动生效保障清单</h3>
+                        </div>
+                        <div style="display: flex; flex-direction: column; gap: 12px;">
+                            <p class="body-text" style="font-size: 18px; line-height: 1.4;">
+                                <strong>终身健保：</strong>MediShield Life 强制生效，保既往症，保费由 MA 账户自动支付。
+                            </p>
+                            <p class="body-text" style="font-size: 18px; line-height: 1.4;">
+                                <strong>终身护保与定期寿险：</strong>CareShield Life 强制，21-65岁产生首笔缴费自动纳保 <strong>DPS</strong>。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 福利边界 -->
+                    <div class="card-color pink">
+                        <div>
+                            <div class="pill white-border">LIMITATIONS</div>
+                            <h3 class="card-headline">福利边界限制提醒</h3>
+                        </div>
+                        <p class="body-text" style="color: var(--ink);">
+                            新PR的<strong>公积金提名不会自动关联</strong>，必须自行手动到柜台或在线办理。绝大多数<strong>政府填补和补贴福利仅限于公民专属</strong>。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chrome-footer">
+                <span>注：PR 享有的 MediShield 医疗津贴比例基本为公民的一半</span>
+                <span>2026.7.2 审核</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 25: 制度对照 -->
+    <section class="slide" data-label="制度对照">
+        <div class="slide-inner">
+            <div class="chrome-eyebrow">SYSTEM COMPARISON</div>
+            <div class="chrome-pagedot">XXV</div>
+            
+            <div class="slide-content">
+                <h2 class="section-headline reveal">制度对照：<em>从「五险一金」到新加坡 CPF</em></h2>
+                <div class="grid-4 reveal reveal-delay-1" style="height: 520px;">
+                    <!-- 所有权 -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="numeral-step">i.</div>
+                            <h3 class="card-headline">所有权性质</h3>
+                        </div>
+                        <p class="body-text" style="font-size: 20px;">
+                            <strong>CPF：</strong>完全属于个人，可终身增值，支持全额提现并作为遗产继承。<br>
+                            <strong>中国：</strong>统筹池 + 个人账户。大头进入社会统筹池。
+                        </p>
+                    </div>
+
+                    <!-- 覆盖体系 -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="numeral-step">ii.</div>
+                            <h3 class="card-headline">覆盖综合度</h3>
+                        </div>
+                        <p class="body-text" style="font-size: 20px;">
+                            <strong>CPF：</strong>一个账户体系全面横向打通养老、重疾大病医疗和民生买房。<br>
+                            <strong>中国：</strong>五大保险与住房公积金分属两套完全独立的不同行政部门。
+                        </p>
+                    </div>
+
+                    <!-- 缴费率 -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="numeral-step">iii.</div>
+                            <h3 class="card-headline">总费率与负担</h3>
+                        </div>
+                        <p class="body-text" style="font-size: 20px;">
+                            <strong>CPF：</strong>合计最高 37%（雇员 20%，雇主 17%）。自雇人士仅强保医疗。<br>
+                            <strong>中国：</strong>根据各省市政策，企业加个人综合费率约为 40% - 50%。
+                        </p>
+                    </div>
+
+                    <!-- 继承保障 -->
+                    <div class="card-color blush">
+                        <div>
+                            <div class="numeral-step" style="color: var(--ink);">iv.</div>
+                            <h3 class="card-headline">继承性与清算</h3>
+                        </div>
+                        <p class="body-text" style="color: var(--ink); font-size: 20px;">
+                            <strong>CPF：</strong>身后未花完的本息及养老保费可以由受益人免税全额清算领取。<br>
+                            <strong>中国：</strong>退休前身故退回个人账户余额，社会统筹划入大池不予退回。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chrome-footer">
+                <span>⚠ 声明：中国各地区各城市费率差异巨大，此处对比仅为数量级逻辑参考</span>
+                <span>2026.7.2 审核</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 26: 放弃身份与销户 -->
+    <section class="slide" data-label="销户全额提取">
+        <div class="slide-inner">
+            <div class="chrome-eyebrow">EXIT RULES</div>
+            <div class="chrome-pagedot">XXVI</div>
+            
+            <div class="slide-content">
+                <h2 class="section-headline reveal">放弃身份：<em>离境与关户提现的处理规则</em></h2>
+                <div class="grid-3 reveal reveal-delay-1" style="height: 520px;">
+                    <!-- 提取路径 -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="pill blush">FULL WITHDRAWAL</div>
+                            <h3 class="card-headline">支持全额免税提现</h3>
+                        </div>
+                        <p class="body-text">
+                            一旦正式注销 PR 身份或新加坡公民身份离境，<strong>可向公积金局申请关闭个人账户，一次性全额免税提取</strong>所有账户内的全部余额。
+                        </p>
+                    </div>
+
+                    <!-- 关户后利息 -->
+                    <div class="card-soft">
+                        <div>
+                            <div class="pill pink">INTEREST DROP</div>
+                            <h3 class="card-headline">关户后的利息骤降</h3>
+                        </div>
+                        <p class="body-text">
+                            2024年4月起实施新规，销户后若未及时将资金转入商业银行，原账户资金利率将瞬间跌至约 <strong>0.05%</strong>（且 <strong>2027 年 4 月起彻底不计息</strong>）。
+                        </p>
+                    </div>
+
+                    <!-- 终止与回流 -->
+                    <div class="card-color sage">
+                        <div>
+                            <div class="pill white-border">TERMINATION</div>
+                            <h3 class="card-headline">保障终止与再回流</h3>
+                        </div>
+                        <p class="body-text" style="color: var(--ink);">
+                            提款过程中，政府可能先抵扣拖欠的保费。销户后医疗险（MediShield）及家属寿险（DPS）立即终止。日后若重新拿回 PR，<strong>无需退还已取钱款</strong>。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chrome-footer">
+                <span>注：如果在海外保留公民或 PR 身份，不能以人在海外为由提前注销或提取</span>
+                <span>2026.7.2 审核</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 27: 要点速览与行动清单 -->
+    <section class="slide" data-label="要点速览">
+        <div class="slide-inner">
+            <div class="chrome-eyebrow" contenteditable="true">SUMMARY</div>
+            <div class="chrome-pagedot">XXVII</div>
+            
+            <div class="slide-content">
+                <h2 class="section-headline reveal" contenteditable="true">要点速览：<em>公积金大局观与行动清单</em></h2>
+                <div class="grid-2 reveal reveal-delay-1" style="height: 520px;">
+                    <!-- 大局 -->
+                    <div class="card-color blush" style="padding: 40px;">
+                        <h3 class="card-headline" contenteditable="true">一图看清五大支柱大局观</h3>
+                        <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 20px;">
+                            <p class="body-text" contenteditable="true" style="color: var(--ink); font-size: 23px;">
+                                <strong>① 退休：</strong>CPF LIFE 终身年金化领取（建议延迟至70岁起领以多获 +35%）。
+                            </p>
+                            <p class="body-text" contenteditable="true" style="color: var(--ink); font-size: 23px;">
+                                <strong>② 医疗：</strong>保健储蓄（MA）+ 住院险（MediShield Life）+ 护理险（CareShield Life）。
+                            </p>
+                            <p class="body-text" contenteditable="true" style="color: var(--ink); font-size: 23px;">
+                                <strong>③ 住房：</strong>普通账户（OA）支持自住房首付月供 + HPS 房贷安全保险。
+                            </p>
+                            <p class="body-text" contenteditable="true" style="color: var(--ink); font-size: 23px;">
+                                <strong>④ 增值：</strong>RSTU 减税填补 + CPFIS 股票理财门槛门票 + 政府配对。
+                            </p>
+                            <p class="body-text" contenteditable="true" style="color: var(--ink); font-size: 23px;">
+                                <strong>⑤ 保障：</strong>家人保障（DPS 家属保障计划）+ 独立的公积金受益人提名。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 行动 -->
+                    <div class="card-soft" style="padding: 40px;">
+                        <h3 class="card-headline">立即落实行动清单三件事</h3>
+                        <div style="display: flex; flex-direction: column; gap: 20px; margin-top: 20px;">
+                            <div style="display: flex; gap: 16px;">
+                                <div class="numeral-step" style="font-size: 36px; margin-bottom: 0;">1.</div>
+                                <p class="body-text" style="font-size: 22px;">
+                                    <strong>极速办理公积金受益人提名：</strong>2分钟在Singpass线上搞定，防止余额冻结和扣除继承税管理费。
+                                </p>
+                            </div>
+                            <div style="display: flex; gap: 16px; border-top: 1px dashed var(--rule-soft); padding-top: 16px;">
+                                <div class="numeral-step" style="font-size: 36px; margin-bottom: 0;">2.</div>
+                                <p class="body-text" style="font-size: 22px;">
+                                    <strong>评估 RSTU 现金填补退税：</strong>评估年末使用现金单向注入 SA/RA，以换取最高 $8k + $8k 退税红利。
+                                </p>
+                            </div>
+                            <div style="display: flex; gap: 16px; border-top: 1px dashed var(--rule-soft); padding-top: 16px;">
+                                <div class="numeral-step" style="font-size: 36px; margin-bottom: 0;">3.</div>
+                                <p class="body-text" style="font-size: 22px;">
+                                    <strong>核对 DPS/HPS 家庭保障：</strong>检查月供额度、赔付覆盖比率，发现保障空隙立即申请商业保险做搭桥填补。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chrome-footer">
+                <span contenteditable="true">三核心数字标杆：缴费37% ｜ 月薪强征上限 $8,000 ｜ 退休 FRS $220,400</span>
+                <span contenteditable="true">2026.7.2 审核</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 28: 数据口径与免责声明 -->
+    <section class="slide" data-label="声明与终章">
+        <div class="slide-inner" style="background: var(--pink);">
+            <div class="chrome-eyebrow" style="color: var(--ink);">FINALE</div>
+            <div class="chrome-pagedot" style="color: var(--ink-soft);">XXVIII</div>
+            
+            <div class="slide-content" style="justify-content: space-between; height: 100%;">
+                <div style="margin-top: auto; margin-bottom: auto; max-width: 1400px; margin-left: auto; margin-right: auto; text-align: center;">
+                    <h1 class="title-display" style="font-size: 80px; color: var(--ink); margin-bottom: 40px;">
+                        感谢聆听，祝您财务健康
+                    </h1>
+                    
+                    <div style="background: rgba(255, 255, 255, 0.45); border-radius: 24px; padding: 40px; margin-top: 24px; text-align: left;">
+                        <p class="body-text" style="color: var(--ink); font-size: 18px; line-height: 1.6; margin-bottom: 16px;">
+                            <strong>数据声明口径：</strong>全部底层数据源自公积金局（CPF Board）等官方资讯，截至2026-07-02核实校准。多数参数于2026年1月1日正式起效实施，法定退休与重新雇佣年龄限期以新加坡人力部（MOM）2026年7月1日最新公布大纲为执行标准。
+                        </p>
+                        <p class="body-text" style="color: var(--ink); font-size: 18px; line-height: 1.6;">
+                            <strong>免责事项：</strong>本演示稿包含且仅包含中立教育宣导性质信息，不构成任何量身定做或个人化的税务计划、专业投资或法律相关建议。页面内的月领估算款额均以官方公布的计算口径为依据，具体应发金款均以会员公积金局系统最新动态状态为唯一准绳。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chrome-footer" style="border-top: 1px dashed rgba(42, 36, 27, 0.35); color: var(--ink-soft);">
+                <span>新加坡中央公积金（CPF）制度全景 ｜ 28页全案</span>
+                <span>2026.7.2 审核 ｜ 版权所有 © Yang Yang</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide Navigation & Scaling Logic Scripts -->
+    <script>
+        class SlidePresentation {
+            constructor() {
+                this.slides = document.querySelectorAll('.slide');
+                this.dotsContainer = document.querySelector('.nav-dots');
+                this.current = 0;
+                this.setupObserver();
+                this.setupKeyboard();
+                this.setupDots();
+                this.hideHintOnScroll();
+            }
+            setupObserver() {
+                const obs = new IntersectionObserver(entries => {
+                    entries.forEach(e => {
+                        if (e.isIntersecting) {
+                            e.target.classList.add('visible');
+                            this.current = [...this.slides].indexOf(e.target);
+                            this.updateDots();
+                        }
+                    });
+                }, { threshold: 0.5 });
+                this.slides.forEach(s => obs.observe(s));
+            }
+            setupKeyboard() {
+                window.addEventListener('keydown', e => {
+                    if (e.key === 'ArrowDown' || e.key === 'ArrowRight' || e.key === ' ') {
+                        e.preventDefault(); this.go(this.current + 1);
+                    } else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') {
+                        e.preventDefault(); this.go(this.current - 1);
+                    }
+                });
+            }
+            setupDots() {
+                this.slides.forEach((s, i) => {
+                    const dot = document.createElement('div');
+                    dot.className = 'dot';
+                    dot.onclick = () => this.go(i);
+                    this.dotsContainer.appendChild(dot);
+                });
+                this.updateDots();
+            }
+            updateDots() {
+                this.dotsContainer.querySelectorAll('.dot').forEach((d, i) => {
+                    d.classList.toggle('active', i === this.current);
+                });
+            }
+            go(i) {
+                if (i >= 0 && i < this.slides.length) {
+                    this.slides[i].scrollIntoView({ behavior: 'smooth' });
+                }
+            }
+            hideHintOnScroll() {
+                const hint = document.querySelector('.keyboard-hint');
+                if (!hint) return;
+                let hidden = false;
+                window.addEventListener('scroll', () => {
+                    if (!hidden && window.scrollY > 50) {
+                        hint.style.opacity = '0';
+                        hidden = true;
+                    }
+                });
+            }
+        }
+
+        class ScaleController {
+            constructor(refWidth = 1920, refHeight = 1080) {
+                this.refW = refWidth;
+                this.refH = refHeight;
+                this.isMobile = /iPhone|iPod|Android.*Mobile|BlackBerry|IEMobile|Opera Mini|webOS/i.test(navigator.userAgent);
+                if (this.isMobile) document.documentElement.classList.add('is-mobile');
+                this.slides = document.querySelectorAll('.slide');
+                this.inners = document.querySelectorAll('.slide-inner');
+                this.resize();
+                window.addEventListener('resize', () => this.resize());
+                window.addEventListener('orientationchange', () => this.resize());
+            }
+            resize() {
+                if (this.isMobile) {
+                    const s = window.innerWidth / this.refW;
+                    const scaledH = this.refH * s;
+                    this.inners.forEach(inner => { inner.style.transform = `scale(${s})`; });
+                    this.slides.forEach(slide => { slide.style.height = `${scaledH}px`; });
+                    return;
+                }
+                const s = Math.min(window.innerWidth / this.refW, window.innerHeight / this.refH);
+                this.inners.forEach(inner => { inner.style.transform = `scale(${s})`; });
+            }
+        }
+
+        // Initialize presentation scripts
+        new SlidePresentation();
+        new ScaleController();
+    </script>
+
+    <!-- Keyboard hint at center bottom -->
+    <div class="keyboard-hint">使用 ↑↓ 或 ←→ 方向键及空格键翻页控制演示</div>
+
+</body></html>

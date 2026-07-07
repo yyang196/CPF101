@@ -1,0 +1,45 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp \"/Users/yyang/.claude/skills/guizang-ppt-skill/assets/template-swiss.html\" \"/Users/yyang/Documents/Claude_proj/CPF101/ppt/index.html\")",
+      "Bash(cp \"/Users/yyang/.claude/skills/guizang-ppt-skill/assets/motion.min.js\" \"/Users/yyang/Documents/Claude_proj/CPF101/ppt/\")",
+      "Bash(cp \"/Users/yyang/.claude/skills/guizang-ppt-skill/assets/motion.min.js\" \"/Users/yyang/Documents/Claude_proj/CPF101/ppt/assets/\")",
+      "Bash(pkill -f \"http.server 8766\")",
+      "Bash(python3 ~/.claude/statusline.py)",
+      "Bash(python3 -c \"import json;d=json.load\\(open\\('/Users/yyang/.claude/settings.json'\\)\\);print\\('settings.json OK · statusLine:',d.get\\('statusLine'\\)\\)\")",
+      "Bash(chmod +x ~/.claude/statusline.py)",
+      "Bash(node -e \"require\\('playwright'\\); console.log\\('pw-ok'\\)\")",
+      "Bash(node -e \"require\\('puppeteer'\\); console.log\\('pp-ok'\\)\")",
+      "Read(//Users/yyang/.cache/**)",
+      "Bash(npx --no-install playwright --version)",
+      "Read(//Applications/Google Chrome.app/Contents/MacOS/**)",
+      "Read(//Applications/**)",
+      "Bash(npm --version)",
+      "Bash(npm init *)",
+      "Bash(npm i *)",
+      "Bash(node -e \"console.log\\('playwright-core', require\\('playwright-core/package.json'\\).version\\)\")",
+      "WebFetch(domain:www.cpf.gov.sg)",
+      "WebFetch(domain:www.careshieldlife.gov.sg)",
+      "WebFetch(domain:www.hdb.gov.sg)",
+      "WebSearch",
+      "Bash(curl -s --max-time 60 \"https://r.jina.ai/https://www.cpf.gov.sg/service/article/how-much-cpf-savings-can-i-withdraw-from-age-65\")",
+      "Bash(curl -s --max-time 60 \"https://r.jina.ai/https://www.cpf.gov.sg/member/infohub/educational-resources/a-guide-to-enhanced-cpf-housing-and-proximity-grant\")",
+      "Bash(curl -s --max-time 60 \"https://r.jina.ai/https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/couples-and-families/enhanced-cpf-housing-grant\")",
+      "Bash(curl -s --max-time 60 \"https://r.jina.ai/https://www.hdb.gov.sg/residential/buying-a-flat/understanding-your-eligibility-and-housing-loan-options/flat-and-grant-eligibility/couples-and-families/enhanced-cpf-housing-grant-families\")",
+      "Bash(curl -s --max-time 60 \"https://r.jina.ai/https://ask.gov.sg/moh/questions/clpjhuuof001ohipnhae6skqs\")",
+      "Bash(curl -s --max-time 60 \"https://r.jina.ai/https://www.cpf.gov.sg/service/article/how-are-cpf-interest-rates-determined\")",
+      "Bash(curl -s --max-time 60 \"https://r.jina.ai/https://www.cpf.gov.sg/member/infohub/news/news-releases/cpf-interest-rates-from-1-january-to-31-march-2026-and-basic-healthcare-sum-for-2026\")",
+      "Bash(curl -s --max-time 60 \"https://r.jina.ai/https://www.mom.gov.sg/employment-practices/retirement\")",
+      "Bash(curl -s --max-time 60 \"https://r.jina.ai/https://www.mom.gov.sg/employment-practices/re-employment\")",
+      "Skill(claude-md-management:revise-claude-md)",
+      "Skill(claude-md-management:revise-claude-md:*)",
+      "Bash(curl -sI --max-time 15 \"https://cdn.jsdelivr.net/npm/smiley-sans@2.0.1/dist/SmileySans-Oblique.ttf.woff2\")",
+      "Bash(curl -sI --max-time 15 \"https://fontsapi.zeoseven.com/292/main/result.css\")",
+      "Bash(curl -s --max-time 15 \"https://fontsapi.zeoseven.com/292/main/result.css\")",
+      "Bash(curl -s --max-time 15 \"https://data.jsdelivr.com/v1/packages/npm/smiley-sans\")"
+    ]
+  },
+  "disabledMcpjsonServers": [
+    "tavily"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "ppt-transit",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["-y", "serve", "-l", "5177", "ppt-transit"],
+      "port": 5177
+    },
+    {
+      "name": "ppt-citizen",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["-y", "serve", "-l", "5178", "ppt-citizen"],
+      "port": 5178
+    }
+  ]
+}

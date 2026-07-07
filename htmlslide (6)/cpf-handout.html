@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>新加坡 CPF 公积金五大支柱速查讲义 ｜ 2026 最新官方口径</title>
+    <!-- Google Fonts & LXGW WenKai GB Screen -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Work+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/cn-fontsource-lxgw-wen-kai-gb-screen/font.css">
+    <style>
+        :root {
+            /* Warm paper base colors */
+            --canvas: #F2EEDF;
+            --paper-dark: #ECE6D2;
+            --ink: #2A241B;
+            --ink-soft: #5C5345;
+            
+            /* Pastel accent palettes */
+            --pink: #E1A4C2;
+            --lemon: #D6DD63;
+            --blush: #E8C9B6;
+            --sage: #B7C7A8;
+            --lilac: #C9BEDC;
+            --card-fill: rgba(255, 255, 255, 0.65);
+            
+            /* Hairlines */
+            --rule-soft: rgba(42, 36, 27, 0.18);
+            --rule-medium: rgba(42, 36, 27, 0.35);
+            
+            /* Typographical scales */
+            --font-display: "Cormorant Garamond", "LXGW WenKai GB Screen", serif;
+            --font-body: "Work Sans", "Noto Sans SC", sans-serif;
+        }
+
+        /* Anti-italic policy override */
+        *, *::before, *::after {
+            font-style: normal !important;
+        }
+
+        body {
+            background-color: var(--canvas);
+            color: var(--ink);
+            font-family: var(--font-body);
+            margin: 0;
+            padding: 40px 0;
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        .poster-container {
+            width: 100%;
+            max-width: 1200px;
+            background-color: var(--canvas);
+            padding: 48px;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            gap: 36px;
+        }
+
+        /* Header Style */
+        .poster-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            border-bottom: 1.5px solid var(--rule-medium);
+            padding-bottom: 24px;
+        }
+
+        .header-title-block h1 {
+            font-family: var(--font-display);
+            font-size: 54px;
+            font-weight: 600;
+            line-height: 1.1;
+            letter-spacing: -0.015em;
+            color: var(--ink);
+            margin: 0 0 12px 0;
+        }
+
+        .header-title-block p {
+            font-family: var(--font-display);
+            font-size: 24px;
+            font-weight: 500;
+            color: var(--ink-soft);
+            margin: 0;
+        }
+
+        .swatch-row {
+            display: flex;
+            gap: 12px;
+            margin-top: 12px;
+        }
+
+        .swatch-dot {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+        }
+
+        /* Core Stats Row */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+        }
+
+        .stat-card {
+            background-color: var(--card-fill);
+            border-radius: 24px;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: none;
+        }
+
+        .stat-card.accent-pink { background-color: var(--pink); }
+        .stat-card.accent-lemon { background-color: var(--lemon); }
+        .stat-card.accent-blush { background-color: var(--blush); }
+        .stat-card.accent-sage { background-color: var(--sage); }
+
+        .stat-num {
+            font-family: var(--font-display);
+            font-size: 48px;
+            font-weight: 600;
+            line-height: 1;
+            color: var(--ink);
+            margin-bottom: 8px;
+        }
+
+        .stat-label {
+            font-family: var(--font-body);
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--ink);
+            margin-bottom: 4px;
+        }
+
+        .stat-desc {
+            font-family: var(--font-body);
+            font-size: 13px;
+            color: var(--ink-soft);
+            line-height: 1.4;
+        }
+
+        /* 5 Pillars Main Grid Layout */
+        .pillars-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 28px;
+        }
+
+        .pillar-card {
+            background-color: var(--card-fill);
+            border-radius: 28px;
+            padding: 32px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+
+        .pillar-card.full-width {
+            grid-column: span 2;
+        }
+
+        .pillar-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px dashed var(--rule-soft);
+            padding-bottom: 14px;
+        }
+
+        .pillar-num {
+            font-family: var(--font-display);
+            font-size: 32px;
+            font-weight: 600;
+            color: var(--ink-soft);
+            background: rgba(255, 255, 255, 0.45);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .pillar-title {
+            font-family: var(--font-display);
+            font-size: 32px;
+            font-weight: 600;
+            color: var(--ink);
+            margin: 0;
+        }
+
+        .pillar-badge {
+            font-family: var(--font-body);
+            font-size: 12px;
+            font-weight: 600;
+            padding: 4px 10px;
+            border-radius: 999px;
+            margin-left: auto;
+        }
+
+        .badge-retirement { background-color: var(--pink); }
+        .badge-healthcare { background-color: var(--sage); }
+        .badge-housing { background-color: var(--lemon); }
+        .badge-topup { background-color: var(--blush); }
+        .badge-insurance { background-color: var(--lilac); }
+
+        .pillar-content-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .pillar-item {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .item-label {
+            font-family: var(--font-body);
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--ink);
+        }
+
+        .item-text {
+            font-family: var(--font-body);
+            font-size: 15px;
+            color: var(--ink-soft);
+            line-height: 1.5;
+        }
+
+        /* Action Checklist Panel */
+        .checklist-panel {
+            background-color: var(--lemon);
+            border-radius: 28px;
+            padding: 32px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .checklist-title {
+            font-family: var(--font-display);
+            font-size: 32px;
+            font-weight: 600;
+            color: var(--ink);
+            margin: 0;
+            border-bottom: 1px dashed var(--rule-medium);
+            padding-bottom: 12px;
+        }
+
+        .checklist-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .checklist-item {
+            background: rgba(255, 255, 255, 0.45);
+            border-radius: 18px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .check-num {
+            font-family: var(--font-display);
+            font-size: 24px;
+            font-weight: 600;
+            color: var(--ink-soft);
+        }
+
+        .check-title {
+            font-family: var(--font-body);
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--ink);
+        }
+
+        .check-body {
+            font-family: var(--font-body);
+            font-size: 14px;
+            color: var(--ink-soft);
+            line-height: 1.4;
+        }
+
+        /* Footer */
+        .poster-footer {
+            border-top: 1.5px solid var(--rule-medium);
+            padding-top: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-family: var(--font-display);
+            font-size: 15px;
+            color: var(--ink-soft);
+        }
+
+        /* Print Settings (Optimized for single page portrait printing) */
+        @media print {
+            body {
+                background-color: var(--canvas) !important;
+                padding: 0 !important;
+                margin: 0 !important;
+                display: block !important;
+            }
+            .poster-container {
+                max-width: 100% !important;
+                padding: 0 !important;
+                gap: 24px !important;
+            }
+            @page {
+                size: A4 portrait;
+                margin: 12mm 15mm 12mm 15mm;
+            }
+            .stat-card, .pillar-card, .checklist-item {
+                box-shadow: none !important;
+            }
+            /* Adjust sizes slightly for strict A4 page fit */
+            .header-title-block h1 { font-size: 40px !important; }
+            .pillar-title { font-size: 26px !important; }
+            .pillar-num { width: 38px !important; height: 38px !important; font-size: 24px !important; }
+            .stat-num { font-size: 38px !important; }
+            .item-label { font-size: 16px !important; }
+            .item-text { font-size: 13px !important; }
+            .checklist-title { font-size: 26px !important; }
+            .check-title { font-size: 14px !important; }
+            .check-body { font-size: 12px !important; }
+            .poster-footer { font-size: 13px !important; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="poster-container">
+        
+        <!-- Header -->
+        <header class="poster-header">
+            <div class="header-title-block">
+                <h1 contenteditable="true">新加坡 CPF 公积金五大支柱速查讲义</h1>
+                <p contenteditable="true">退休 ｜ 医疗 ｜ 住房 ｜ 增值 ｜ 保障  ·  SC &amp; PR 极速通关指南</p>
+            </div>
+            <div style="text-align: right;">
+                <div class="swatch-row">
+                    <div class="swatch-dot" style="background-color: var(--pink);"></div>
+                    <div class="swatch-dot" style="background-color: var(--lemon);"></div>
+                    <div class="swatch-dot" style="background-color: var(--blush);"></div>
+                    <div class="swatch-dot" style="background-color: var(--sage);"></div>
+                    <div class="swatch-dot" style="background-color: var(--lilac);"></div>
+                </div>
+                <div style="margin-top: 14px; font-family: var(--font-display); font-size: 16px; color: var(--ink-soft);" contenteditable="true">
+                    数据校准：2026.7.2 审核版
+                </div>
+            </div>
+        </header>
+
+        <!-- Stats Grid -->
+        <section class="stats-grid">
+            <div class="stat-card accent-pink">
+                <div class="stat-num" contenteditable="true">37%</div>
+                <div class="stat-label" contenteditable="true">最高强缴费率</div>
+                <div class="stat-desc" contenteditable="true">≤55岁雇员与雇主联合缴纳比例，雇工20%，雇主17%。</div>
+            </div>
+            <div class="stat-card accent-lemon">
+                <div class="stat-num" contenteditable="true">$8,000</div>
+                <div class="stat-label" contenteditable="true">月薪缴费顶限</div>
+                <div class="stat-desc" contenteditable="true">2026年强缴月薪基准硬上限。年度缴纳总上限为$37,740。</div>
+            </div>
+            <div class="stat-card accent-blush">
+                <div class="stat-num" contenteditable="true">$220.4k</div>
+                <div class="stat-label" contenteditable="true">FRS 全额退休金</div>
+                <div class="stat-desc" contenteditable="true">55岁退休账户RA的基本标杆。2026年BRS为$110.2k，ERS为$440.8k。</div>
+            </div>
+            <div class="stat-card accent-sage">
+                <div class="stat-num" contenteditable="true">$79,000</div>
+                <div class="stat-label" contenteditable="true">BHS 保健储蓄顶限</div>
+                <div class="stat-desc" contenteditable="true">2026年 MA 储蓄上限（65岁后冻结）。超额利息自动回补 OA/SA/RA。</div>
+            </div>
+        </section>
+
+        <!-- 5 Pillars -->
+        <main class="pillars-container">
+            
+            <!-- Pillar 1: 退休 -->
+            <div class="pillar-card">
+                <div class="pillar-header">
+                    <div class="pillar-num">①</div>
+                    <h2 class="pillar-title" contenteditable="true">退休保障：终身金钥匙</h2>
+                    <span class="pillar-badge badge-retirement" contenteditable="true">CPF LIFE 终身入息</span>
+                </div>
+                <div class="pillar-content-list">
+                    <div class="pillar-item">
+                        <div class="item-label" contenteditable="true">RA 退休账户建立</div>
+                        <div class="item-text" contenteditable="true">年满 55 岁时，系统自动将原 OA 与 SA 里的余额划入新设的 RA（退休账户）中，作为 CPF LIFE 的投保年金本金。</div>
+                    </div>
+                    <div class="pillar-item">
+                        <div class="item-label" contenteditable="true">CPF LIFE 三大方案</div>
+                        <div class="item-text" contenteditable="true"><strong>标准计划 (Standard)</strong>: 默认首选，月领入息最高 ｜ <strong>基本计划 (Basic)</strong>: 保本留遗产 ｜ <strong>递增计划 (Escalating)</strong>: 每年 +2% 入息抗通胀。</div>
+                    </div>
+                    <div class="pillar-item">
+                        <div class="item-label" contenteditable="true">起领与延迟加码</div>
+                        <div class="item-text" contenteditable="true">65 岁起领，可选择延迟领取直到 70 岁。每延迟一年，终身按月领取的款额将<strong>自动加码 +7%</strong>，最高可增额 <strong>+35%</strong>。</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pillar 2: 医疗 -->
+            <div class="pillar-card">
+                <div class="pillar-header">
+                    <div class="pillar-num">②</div>
+                    <h2 class="pillar-title" contenteditable="true">医疗保障：三支柱防线</h2>
+                    <span class="pillar-badge badge-healthcare" contenteditable="true">MediSave / Shield</span>
+                </div>
+                <div class="pillar-content-list">
+                    <div class="pillar-item">
+                        <div class="item-label" contenteditable="true">MediSave 保健储蓄 (MA)</div>
+                        <div class="item-text" contenteditable="true">个人医疗及特定大病险保费专用账户，保额上限 BHS = $79,000。60岁以上老人每年享 $400 的 Flexi-MediSave 门诊特特惠。</div>
+                    </div>
+                    <div class="pillar-item">
+                        <div class="item-label" contenteditable="true">MediShield Life 终身健保</div>
+                        <div class="item-text" contenteditable="true">全民强制重疾住院险，保终身、保既往症。可利用私人医疗险 IP 综合健保升级至私立或 A/B1 级病房，MA 账户可冲抵大部分保费。</div>
+                    </div>
+                    <div class="pillar-item">
+                        <div class="item-label" contenteditable="true">CareShield Life 终身护保</div>
+                        <div class="item-text" contenteditable="true">重度失能长期护理险，保费扣至 67 岁。当发生重度残障丧失独立生活能力时，可享受终身每月发放的无条件护理现金津贴。</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pillar 3: 住房 -->
+            <div class="pillar-card">
+                <div class="pillar-header">
+                    <div class="pillar-num">③</div>
+                    <h2 class="pillar-title" contenteditable="true">置业住房：居者有其屋</h2>
+                    <span class="pillar-badge badge-housing" contenteditable="true">OA 购房 ｜ HPS 房贷险</span>
+                </div>
+                <div class="pillar-content-list">
+                    <div class="pillar-item">
+                        <div class="item-label" contenteditable="true">置业津贴与 OA 动用</div>
+                        <div class="item-text" contenteditable="true">可动用 OA 余额进行 HDB 组屋或私人住宅的首付与月供。注意：房契必须覆盖全户最年轻买家至 <strong>95 岁</strong>方能足额支用。</div>
+                    </div>
+                    <div class="pillar-item">
+                        <div class="item-label" contenteditable="true">两道限额（由贷款类型决定）</div>
+                        <div class="item-text" contenteditable="true">• <strong>HDB 贷款</strong>：新组屋不设限，转售组屋封顶在 VL（购价/估价取低），超额须付现金；• <strong>银行贷款</strong>：达 VL 后须留存 BRS 才能继续动用至 WL（VL的 120%），超额须付现金。*房契须覆至 <strong>95 岁</strong>。</div>
+                    </div>
+                    <div class="pillar-item">
+                        <div class="item-label" contenteditable="true">卖房本息回填规则 (P+I)</div>
+                        <div class="item-text" contenteditable="true">卖房时，曾动用的公积金<strong>本金 + 2.5% 累计应计利息（P+I）</strong>必须全数原路退回 CPF 账户，55岁后优先回补 RA 账户。</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pillar 4: 增值 -->
+            <div class="pillar-card">
+                <div class="pillar-header">
+                    <div class="pillar-num">④</div>
+                    <h2 class="pillar-title" contenteditable="true">主动增值：退税与匹配</h2>
+                    <span class="pillar-badge badge-topup" contenteditable="true">RSTU ｜ CPFIS ｜ MRSS</span>
+                </div>
+                <div class="pillar-content-list">
+                    <div class="pillar-item">
+                        <div class="item-label" contenteditable="true">RSTU 退休填补（最高$16k减税）</div>
+                        <div class="item-text" contenteditable="true">用现金填补本人和家人的 SA/RA 账户。每年分别可享受最高 <strong>$8,000 (本人) + $8,000 (家人) 的直接个人所得税减免</strong>，资金不可逆。</div>
+                    </div>
+                    <div class="pillar-item">
+                        <div class="item-label" contenteditable="true">MRSS 退休配对 (1:1 免费福利)</div>
+                        <div class="item-text" contenteditable="true">针对未达 FRS 的中低收入乐龄（及残障）人士填补，<strong>政府提供 1:1 等额现金配对填补</strong>，每年最高 $2,000，终身顶限 $20,000（限公民）。</div>
+                    </div>
+                    <div class="pillar-item">
+                        <div class="item-label" contenteditable="true">CPFIS 理财投资门槛</div>
+                        <div class="item-text" contenteditable="true">OA 保留 $20,000 且 SA 保留 $40,000 门槛后的多余资金，可进行 CPFIS 股票及基金理财，盈亏自负，目标是跑赢基础利率。</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pillar 5: 保障 (Full Width to keep symmetry and density) -->
+            <div class="pillar-card full-width">
+                <div class="pillar-header">
+                    <div class="pillar-num">⑤</div>
+                    <h2 class="pillar-title" contenteditable="true">人身与身后保障：家庭安全气囊</h2>
+                    <span class="pillar-badge badge-insurance" contenteditable="true">DPS 定期寿 ｜ Beneficiary Nomination</span>
+                </div>
+                <div class="pillars-container" style="gap: 24px;">
+                    <div class="pillar-item">
+                        <div class="item-label" contenteditable="true">DPS 家属保障计划</div>
+                        <div class="item-text" contenteditable="true">新加坡标配的定期寿。公民和 PR 首次工作并存入公积金时<strong>后台自动承保</strong>，由大东方人寿运营。保额：60岁前 $70,000，60-65岁 $55,000，保费从 OA 自动划扣，费率超低。</div>
+                    </div>
+                    <div class="pillar-item">
+                        <div class="item-label" contenteditable="true">CPF Beneficiary Nomination 公积金提名</div>
+                        <div class="item-text" contenteditable="true"><strong>独立于个人遗嘱：</strong>遗嘱管不着 CPF。如不办提名，身后公积金将扣除遗产管理费由公共信托局法定分发。16岁起 Singpass 线上办理。<strong>结婚（登记）后旧提名一律自动作废，必须重办！</strong></div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+
+        <!-- Action Guide Panel -->
+        <section class="checklist-panel">
+            <h2 class="checklist-title" contenteditable="true">听众核心实操行动指南（马上办）</h2>
+            <div class="checklist-grid">
+                <div class="checklist-item">
+                    <div class="check-num">01.</div>
+                    <div class="check-title" contenteditable="true">线上办理公积金受益人提名</div>
+                    <div class="check-body" contenteditable="true">花 2 分钟登录 Singpass 网页，指定 2 名亲友在线见证办理提名。特别提示：<strong>新婚人士一定要重新申报</strong>，防止保障落空。</div>
+                </div>
+                <div class="checklist-item">
+                    <div class="check-num">02.</div>
+                    <div class="check-title" contenteditable="true">利用 RSTU 计划年末避税</div>
+                    <div class="check-body" contenteditable="true">在高税率高收入阶段，通过公积金局 RSTU 通道用现金单向填补 SA/RA，赚取 4% 复利的同时，直接获得最高 **$16,000** 的退税额度。</div>
+                </div>
+                <div class="checklist-item">
+                    <div class="check-num">03.</div>
+                    <div class="check-title" contenteditable="true">自检 DPS &amp; HPS 家庭缺口</div>
+                    <div class="check-body" contenteditable="true">检查自己的房贷还款比率（是否需要 HPS 全覆盖）和人身定期险额度（DPS 目前上限仅为$70k）。如果存在严重财务空缺，应及时利用商业险搭桥补足。</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="poster-footer">
+            <span contenteditable="true">版权所有 © 2026 Yang Yang ｜ 新加坡中央公积金（CPF）制度全景五大支柱速查讲义</span>
+            <span contenteditable="true">声明：本讲义为教育性内容，不构成具体个人化税务或理财规划建议，一切参数和算法最终均以公积金官方政策条款为准。</span>
+        </footer>
+
+    </div>
+
+</body>
+</html>
